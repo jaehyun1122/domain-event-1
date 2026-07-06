@@ -1,0 +1,6 @@
+/config.php
+/data/*.sqlite
+/data/*.sqlite-*
+/data/sessions/
+/vendor/
+/.phpunit.cache/

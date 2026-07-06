@@ -1,0 +1,18 @@
+{
+    "name": "domain-top/domain-transfer-event",
+    "description": "domain.com 도메인 양도 이벤트",
+    "license": "MIT",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
